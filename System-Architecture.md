@@ -5,7 +5,7 @@
 ### User Table Schema  
 
 The `User` table stores information about each registered user in the system. Below is a breakdown of each column and its purpose.  
-
+#### Table Structure
 | Column         | Type          | Description |
 |---------------|--------------|-------------|
 | **id** (PK)   | UUID / INT    | The primary key, a unique identifier for each user. Typically an auto-incremented integer or a UUID. |

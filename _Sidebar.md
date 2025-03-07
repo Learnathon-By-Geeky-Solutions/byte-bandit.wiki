@@ -1,9 +1,9 @@
 # Byte Bandit Wiki
 
 ## 📌 [Introduction](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Introduction)
-- [Project Overview](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Introduction#project-overview)
-- [Intended Use](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Introduction#intended-use)
-- [Project Scope](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Introduction#project-scope)
+- [Project Overview](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Introduction###project-overview)
+- [Intended Use](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Introduction###intended-use)
+- [Project Scope](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Introduction###project-scope)
 
 ## ⚙️ [Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements)
 - [Functional Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements#functional-requirements)

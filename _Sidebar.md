@@ -16,7 +16,7 @@
 ## 🏗 [System Design](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/System-Design)
 - [Architecture Diagram](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/System-Design#architecture-diagram)
 - [Component Descriptions](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/System-Design#component-descriptions)
-- [Data Model](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/System-Design#data-model)
+- [Data Model](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Data-Model)
 - [API Endpoints](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/System-Design#api-endpoints)
 
 ## 🛠 [Detailed Design](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Detailed-Design)

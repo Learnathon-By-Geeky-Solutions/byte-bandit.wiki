@@ -7,11 +7,11 @@
 
 ## ⚙️ [Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements)
 - [Functional Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements)
-  - [User Management](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements#user-management)
-  - [File Operations](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements#file-operations)
-  - [Folder Operations](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements#folder-operations)
-  - [File and Folder Sharing](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements#file-and-folder-sharing)
-- [Non-Functional Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements/Non-Functional-Requirements)
+  - [User Management](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements#user-management)
+  - [File Operations](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements#file-operations)
+  - [Folder Operations](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements#folder-operations)
+  - [File and Folder Sharing](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements#file-and-folder-sharing)
+- [Non-Functional Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Non-Functional-Requirements)
 
 ## 🏗 [System Design](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/System-Design)
 - [Architecture Diagram](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/System-Design#architecture-diagram)

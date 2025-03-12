@@ -6,7 +6,7 @@
 - [Project Scope](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Home##project-scope)
 
 ## ⚙️ [Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements)
-- [Functional Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements/Functional-Requirements)
+- [Functional Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements)
   - [User Management](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements#user-management)
   - [File Operations](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements#file-operations)
   - [Folder Operations](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements#folder-operations)

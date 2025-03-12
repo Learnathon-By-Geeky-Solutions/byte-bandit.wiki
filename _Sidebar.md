@@ -5,7 +5,7 @@
 - [Intended Use](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Home##intended-use)
 - [Project Scope](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Home##project-scope)
 
-## ⚙️ [Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Requirements)
+## ⚙️ [Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements)
 - [Functional Requirements](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements)
   - [User Management](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements#user-management)
   - [File Operations](https://github.com/Learnathon-By-Geeky-Solutions/byte-bandit/wiki/Functional-Requirements#file-operations)

@@ -1,6 +1,6 @@
 ![banner](https://github.com/user-attachments/assets/56718f81-8932-4033-b4a2-53df2da535bc)
 
-# Wiki has been moved to [here](https://head.oakcan-docs.pages.dev/).
+# Wiki has been moved to [here](https://oakcan-docs.pages.dev/).
 ---
 ## Project Overview
 Oakcan is a secure and efficient file storage and sharing platform designed to meet the needs of individuals and teams looking for a reliable way to store, manage, and share their files. It provides a simple and intuitive interface for users to upload, download, synchronize, and securely share their files.
